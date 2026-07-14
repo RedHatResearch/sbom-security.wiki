@@ -1,4 +1,3 @@
-# State of the Art – Competition
 
 Competitor analysis for the SBOM/AIBOM tool — features, UX, reusable code.
 
