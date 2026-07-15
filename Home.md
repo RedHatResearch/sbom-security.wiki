@@ -1,1 +1,2 @@
 - [State of the Art – Competition](State-of-the-Art-–-Competition)
+- [SBOM Regulations & GRC](SBOM-Regulations-&-GRC)
