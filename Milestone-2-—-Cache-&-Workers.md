@@ -96,4 +96,4 @@ Milestone 1 answers whether a CVE exists. Nothing yet answers whether it matters
 The cheapest opening move is already in data being parsed and discarded: lockfiles mark development dependencies with `"dev": true`, and build tools never reach production.
 
 ---
-Source & discussion: [Milestone 2 issue](PASTE-ISSUE-URL)
+Source & discussion: [Milestone 2 issue](https://github.com/RedHatResearch/sbom-security/issues/11#issue-5316618326)
